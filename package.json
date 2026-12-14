@@ -1,0 +1,14 @@
+{
+  "name": "js-ts-basic",
+  "version": "1.0.0",
+  "description": "project học JS TS cơ bản cho tester",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "info": "node bai-01-cai-dat/info.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
