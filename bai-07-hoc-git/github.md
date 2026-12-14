@@ -4,4 +4,3 @@ git add . //Thêm tất cả các file thay đổi
 git commit -m "Thêm bài" 
 git push //Đẩy code lên github
 git pull // Lấy code mới nhất về
-
