@@ -155,3 +155,18 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Playwright outputs & cache
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Build & TypeScript output
+dist/
+build/
+*.tsbuildinfo
+
+.DS_Store
+**/.DS_Store
