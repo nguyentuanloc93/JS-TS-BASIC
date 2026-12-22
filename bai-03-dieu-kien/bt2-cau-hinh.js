@@ -1,3 +1,9 @@
+/*Tạo file bt2-cau-hinh.js. Đọc ENV (mặc định dev), dùng switch chọn timeout: dev là 60000, staging là 30000, prod là 15000; 
+giá trị khác thì báo không hợp lệ và không rơi vào prod. 
+Khai báo const configRetries = 0; và đặt retries mặc định là 2 sao cho giá trị 0 được giữ nguyên. Chạy với ENV=staging phải in ra:
+
+[staging] timeout=30000, retries=0*/
+
 let env = "staging";
 const configRetries = 0;
 let timeout;

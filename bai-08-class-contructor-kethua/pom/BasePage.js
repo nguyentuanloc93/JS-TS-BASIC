@@ -1,15 +1,19 @@
 //phải có từ khoá export trước class: cho phép file khác lấy class này
 export class BasePage {
-  constructor(page, path) {
-    this.page = page;
-    this.url = `https://crm.anhtester.com${path}`;
-  }
-
   open() {
-    this.page.goto(this.url);
+    console.log("Mở trang web");
   }
 
+  fill(field, value) {
+    console.log(`Nhập "${value}" vào ô ${field}`);
+  }
+
+  click(button) {
+    console.log(`Click nút ${button}`);
+  }
+
+  //hàm trả về
   getTitle() {
-    return this.page.title();
+    return "Trang đăng nhập";
   }
 }

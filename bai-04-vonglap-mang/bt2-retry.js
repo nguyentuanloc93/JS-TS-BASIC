@@ -1,3 +1,5 @@
+//cho phép tối đa 5 lần, giả lập tới lần thứ 4 mới PASS
+
 const loginUrl = "https://crm.anhtester.com/admin/authentication";
 let maxAttempts = 5;
 let attempt = 1;

@@ -1,3 +1,6 @@
+/*Tạo file bt2-doi-ra-so.js với 3 chuỗi: '  $2,400.00 ', '3.600.000 ₫' và 'Showing 1 to 25 of 137 entries'. 
+Đổi hai chuỗi tiền ra số, lấy con số 137 bằng split, in từng kết quả kèm typeof.*/
+
 let chuoi1="  $2,400.00 ";
 let chuoi2="3.600.000 ₫";
 let chuoi3="Showing 1 to 25 of 137 entries";
